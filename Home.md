@@ -1,4 +1,4 @@
 Welcome to the leeksLazyLogger wiki!
 
-# The Wiki Has Moved!
-## to [lazylogger.eartharoid.me](https://lazylogger.eartharoid.me/)
+# The wiki has moved
+## to [logger.eartharoid.me](https://logger.eartharoid.me/)
